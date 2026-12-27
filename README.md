@@ -1,79 +1,64 @@
-📘 Deep Research by ChatGPT & Google Gemini | 深度研究开源报告合集
+# 📘 AI Research Archives | 深度研究报告合集
 
-Welcome! This is an open collection of AI-generated Deep Research reports using ChatGPT and Google Gemini 3 Pro's advanced research capabilities. All reports are freely available for learning, reference, or further discussion.
+简体中文 | [English](README_EN.md) | [Deutsch](README_DE.md)
 
-欢迎！这是一个基于 ChatGPT 及 Google Gemini 3 Pro 深度研究能力生成的研究报告开源合集，所有内容完全免费公开，欢迎用于学习参考、资料拓展与交流讨论。
+一个公开浏览的 AI 辅助研究报告归档，收集使用 ChatGPT、Google Gemini 等 Deep Research 工具生成或辅助整理的多主题资料，也包含贡献者提交和第三方分享的报告。适用于学习参考、问题探索、资料整理与交流。
 
-## 📂 文件组织结构 | Repository Structure
+本仓库不是经过同行评审的学术出版物。报告可能包含错误、过时信息或不完整的引用；不同报告的生成工具、时间和方法也可能不同，并未逐份核实。
 
-所有研究报告已按主题分类整理到 `分类报告-Categorized-Reports/` 目录下：
+## 📂 文件组织结构
 
-```
-分类报告-Categorized-Reports/
-├── 01-教育与学习-Education-Learning/        # 英语学习、学术研究、竞赛指南等
-├── 02-职业与发展-Career-Development/        # AI时代职业规划、技能跃迁等
-├── 03-投资与理财-Investment-Finance/        # 股市投资、财富系统、金融知识等
-├── 04-心理学与哲学-Psychology-Philosophy/   # 心理学理论、思维模型、人生哲学等
-├── 05-AI与技术-AI-Technology/               # 人工智能、技术趋势、科技发展等
-├── 06-社会研究-Social-Research/             # 社会现象、文化变迁、人口问题等
-├── 07-个人成长-Personal-Growth/             # 认知系统、学习方法、自我提升等
-└── 08-全球分析-Global-Analysis/             # 国际对比、经济政治环境分析等
-```
+报告按主题存放于 [分类报告-Categorized-Reports](%E5%88%86%E7%B1%BB%E6%8A%A5%E5%91%8A-Categorized-Reports/)。
 
-🔍 What's Inside? / 项目内容
-- AI生成的多主题深度研究报告（涵盖80+份研究文档）
-- 系统化的分类整理，便于查找和学习
-- 高质量提示词与结构化输出结果
-- 报告内容持续更新中
+截至 2026 年 12 月 27 日，按仓库文件树统计：
 
-🌱 Open Source Spirit / 开源精神
-All contents are released under an open license. Feel free to use, cite, or even contribute your own reports or prompts!
+| 分类（点击浏览） | DOCX | PDF | 文件数 |
+|---|---:|---:|---:|
+| [01 · 教育与学习](%E5%88%86%E7%B1%BB%E6%8A%A5%E5%91%8A-Categorized-Reports/01-%E6%95%99%E8%82%B2%E4%B8%8E%E5%AD%A6%E4%B9%A0-Education-Learning/) | 14 | 1 | 15 |
+| [02 · 职业与发展](%E5%88%86%E7%B1%BB%E6%8A%A5%E5%91%8A-Categorized-Reports/02-%E8%81%8C%E4%B8%9A%E4%B8%8E%E5%8F%91%E5%B1%95-Career-Development/) | 5 | 2 | 7 |
+| [03 · 投资与理财](%E5%88%86%E7%B1%BB%E6%8A%A5%E5%91%8A-Categorized-Reports/03-%E6%8A%95%E8%B5%84%E4%B8%8E%E7%90%86%E8%B4%A2-Investment-Finance/) | 20 | 6 | 26 |
+| [04 · 心理学与哲学](%E5%88%86%E7%B1%BB%E6%8A%A5%E5%91%8A-Categorized-Reports/04-%E5%BF%83%E7%90%86%E5%AD%A6%E4%B8%8E%E5%93%B2%E5%AD%A6-Psychology-Philosophy/) | 9 | 8 | 17 |
+| [05 · AI 与技术](%E5%88%86%E7%B1%BB%E6%8A%A5%E5%91%8A-Categorized-Reports/05-AI%E4%B8%8E%E6%8A%80%E6%9C%AF-AI-Technology/) | 4 | 1 | 5 |
+| [06 · 社会研究](%E5%88%86%E7%B1%BB%E6%8A%A5%E5%91%8A-Categorized-Reports/06-%E7%A4%BE%E4%BC%9A%E7%A0%94%E7%A9%B6-Social-Research/) | 6 | 5 | 11 |
+| [07 · 个人成长](%E5%88%86%E7%B1%BB%E6%8A%A5%E5%91%8A-Categorized-Reports/07-%E4%B8%AA%E4%BA%BA%E6%88%90%E9%95%BF-Personal-Growth/) | 15 | 5 | 20 |
+| [08 · 全球分析](%E5%88%86%E7%B1%BB%E6%8A%A5%E5%91%8A-Categorized-Reports/08-%E5%85%A8%E7%90%83%E5%88%86%E6%9E%90-Global-Analysis/) | 3 | 1 | 4 |
+| **合计** | **76** | **29** | **105** |
 
-所有内容遵循开源协议发布，欢迎自由使用、引用，或提交你的研究报告与提示词，共建共享。
+统计的是文件，而非独立报告数量；其中有 5 组同一目录、同名（不含扩展名）的 DOCX/PDF 文件，尚未比较其实际内容。当前仓库未单独维护提示词库，部分报告可能在文档内包含提示词。
 
-📬 Contact / 联系方式
-Feel free to open an issue or pull request for collaboration or suggestions.
-如有任何建议或合作意向，欢迎通过 issue 或 PR 联系。
+## 🔍 如何使用
 
-## 🧩 欢迎贡献你的研究报告！ | Contribute Your Research Reports!
+1. 从上表选择主题，打开对应目录。
+2. PDF 可用于阅读，DOCX 可下载后在兼容文字处理软件中打开。
+3. 重点结论请回溯原始引用、数据来源、生成日期及方法；涉及投资、职业或其他重要决策时尤其不要直接把 AI 报告当作专业建议。
+4. 引用时区分报告作者、原始资料作者和归档者，并附上可核实来源及版本。
 
-如果你也使用 ChatGPT 或 Google Gemini 3 Pro 的 Deep Research 工具进行过高质量研究，欢迎你分享内容到本仓库。
+## 🧩 贡献与反馈
 
-If you've used ChatGPT or Google Gemini 3 Pro's Deep Research features to produce high-quality reports, feel free to share them here.
+欢迎分享有权提交的 Deep Research 报告或提示词，以及补充来源和纠正错误。
 
-### 贡献方式 | Contribution Methods:
+- **Pull Request（推荐）**：将文件放入对应分类目录，附上标题、作者或贡献者、生成工具及日期（如已知）、原始链接及适用许可或分享权限。
+- **Issue**：提供报告链接、来源、适用的许可或需要纠正的问题；由维护者审核后决定是否归档。
 
-1. **Pull Request（推荐）**: 将你的报告文件添加到相应的 `分类报告-Categorized-Reports/` 分类目录，并附带说明
-2. **Issue 提交**: 创建 issue 并附上你的报告链接（Markdown、PDF、Notion等格式），我会审核并整理入库
+请勿提交无权分享的第三方资料、私密信息或未脱敏数据。
 
+## 🙏 鸣谢与来源
 
-### 🙏 鸣谢来源 | Attribution & Acknowledgement
+- **Howie 和小能熊（Howie & Candobear）**：原 README 说明部分报告来自其公开分享，并感谢其研究成果对项目结构与研究路径的启发。原列来源：[课程页面](https://gpt.candobear.com/courses/kv2510-openai-deep-research)，YouTube 频道 @Howie和小能熊。这里保留原有署名；尚未逐份核对报告身份或再分发许可。
+- **Algebraaaa**：感谢其在 [PR #1](https://github.com/roclee2692/AI-Research-Archives/pull/1) 中整理目录并贡献两篇金融研究报告，以及在 [PR #2](https://github.com/roclee2692/AI-Research-Archives/pull/2) 中贡献四个报告标题（六个文件）。PR 是贡献记录，并非独立的逐文件许可核验。
 
-本仓库中的部分深度研究报告来自于 YouTube 内容创作者 **Howie 和小能熊** 的公开分享。  
-感谢 Howie 免费开放他的高质量研究成果，极大地启发了本项目的内容结构与研究路径。
+### 关于来源待核实的报告
 
-🧭 原始来源链接：https://gpt.candobear.com/courses/kv2510-openai-deep-research  
-📺 相关频道：YouTube @Howie和小能熊
+《当前AI技术发展对普通程序员的影响及全球市场环境分析》位于“职业与发展”目录。根据原 README，该 DOCX 来自互联网资料，但原始来源无法准确追溯；保留此说明，不将其描述为已验证授权的材料。原作者或知情者如能补充来源、许可或希望移除，请通过仓库 Issue 联系维护者。感谢理解。
 
+## 🌱 许可与使用范围
 
-Some of the deep research reports in this repository are adapted from the public research content shared by YouTube creator **Howie & Candobear**.  
-We sincerely thank Howie for generously providing free access to such high-quality research resources, which have inspired the structure and approach of this project.
+根目录 [LICENSE](LICENSE) 声明 **CC BY-NC-SA 4.0（署名-非商业性使用-相同方式共享）**，详见 [许可全文](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-Hans)。
 
-🧭 Original Source: https://gpt.candobear.com/courses/kv2510-openai-deep-research  
-📺 Related Channel: YouTube @Howie和小能熊
+在许可人有权授权且该许可适用的范围内，可以按照许可条件作非商业分享或改作，包括署名、标明修改并按相同许可共享改作。
 
+公开可浏览不等于每份报告都已获得再分发授权。仓库的许可声明不能代替第三方或来源待核实报告的逐文件权利确认；再利用前请核查原始来源与其适用许可。这里不改变根目录许可证、文件或既有版权归属，也不对任何报告作侵权认定。
 
-### 📄 关于《当前AI技术发展对普通程序员的影响及全球市场环境分析》报告  
-> 📝 本报告内容来自互联网开源资料，初始来源已无法准确追溯。上传目的仅为学习交流与归档整理，如原作者介意，请联系我删除，谢谢理解。
+## 📬 联系方式
 
-This report, titled *“The Impact of Current AI Developments on Ordinary Programmers and the Global Market Environment”*, was sourced from open materials on the internet. The original source has unfortunately been lost and cannot be verified.  
-It is uploaded here solely for the purpose of study, academic sharing, and archival.  
-If you are the original author and wish for the content to be removed, please contact me and I will take it down. Thank you for your understanding.
-
-本作品采用“署名-非商业性使用-相同方式共享 4.0 国际协议”（CC BY-NC-SA 4.0）授权。  
-欢迎在非商业场景中自由分享和修改，但请保留作者署名并注明原始仓库链接。  
-协议全文：https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-Hans
-
-This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).  
-You may share and adapt it for non-commercial purposes, but please credit the author and link back to the original repository.  
-License: https://creativecommons.org/licenses/by-nc-sa/4.0/
+欢迎通过 GitHub [Issues](https://github.com/roclee2692/AI-Research-Archives/issues) 或 Pull Requests 提交建议、来源补充、纠错或权利问题。
